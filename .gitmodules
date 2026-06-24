@@ -1,0 +1,3 @@
+[submodule "Packages/DoughFramework"]
+	path = Packages/DoughFramework
+	url = https://github.com/rnrdjrdl5/DoughFramework.git
